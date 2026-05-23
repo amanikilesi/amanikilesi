@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Amani Kilesi 👋
 
-<!--
-**amanikilesi/amanikilesi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer from Tanzania 🇹🇿
 
-Here are some ideas to get you started:
+## Skills
+- PHP
+- MySQL
+- JavaScript
+- Bootstrap
+- Dart
+- Flutter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- School Management Systems
+- Mobile App Development
+- Educational Technology
+- Scholarship Opportunities
+
+## Projects
+- School Management System
+- Library Management System
+- Student Results Processing System
+
+## Goal
+To build impactful technology solutions for African education systems.
